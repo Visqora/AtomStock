@@ -23,7 +23,7 @@
   --tracking-note: 0.04em;
 
   --type-intro: clamp(90px, 11vw, 190px);
-  --type-hero: clamp(80px, 24vw, 440px);
+  --type-hero: clamp(48px, 16vw, 440px); /* 24vw fit the 6-letter "melune"; 9-letter "atomquest" needs 16vw for the same 78% width */
   --type-portal: clamp(58px, 6.7vw, 120px);
   --type-about: clamp(42px, 5.4vw, 85px);
   --type-nav: 18px;
