@@ -1,0 +1,28 @@
+.header {
+  position: absolute;
+  inset: var(--header-top) var(--gutter) auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 4;
+  font-size: var(--type-nav);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.nav {
+  display: flex;
+  gap: var(--nav-gap);
+}
+
+/* no top: it sits on the row's centre line through its static position */
+.brand {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.brand img {
+  display: block;
+  width: var(--mark-width);
+}
